@@ -1,0 +1,7 @@
+{
+  "name": "Shree Dev International",
+  "description": "Premium manufacturer and exporter of wooden, iron, and marble handicraft products from Jodhpur, India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

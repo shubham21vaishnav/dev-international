@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-earth-50: #fdfcfb;
+  --color-earth-100: #f7f3f0;
+  --color-earth-200: #eee5de;
+  --color-earth-300: #d9c8bc;
+  --color-earth-400: #c1a692;
+  --color-earth-500: #a6846a;
+  --color-earth-600: #8c6a52;
+  --color-earth-700: #735441;
+  --color-earth-800: #5a4234;
+  --color-earth-900: #423128;
+}
+
+@layer base {
+  body {
+    @apply bg-earth-50 text-earth-900 antialiased;
+  }
+}
+
+.glass-nav {
+  @apply sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-earth-200;
+}
+
+.product-card-hover {
+  @apply transition-all duration-500 hover:shadow-2xl hover:-translate-y-2;
+}
+
